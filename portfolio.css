@@ -1,0 +1,343 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+}
+.header {
+    padding: 20px;
+    height: 350px;
+    background: linear-gradient(to right, #2563eb, #1e3a8a);
+    border-radius:18px;
+}
+.header-content{
+    display: flex;
+    justify-content:space-between;
+    margin-left: auto;
+    margin-bottom: 15px;
+    align-items: center;
+    flex-direction: row;
+    align-content: center;
+    gap: 20px;
+}
+.header h1{
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: #0f172a; /* darker text for contrast */
+
+}
+.header a{
+    text-decoration: none;
+    color: #fafafa;
+    font-size: 1em;
+    
+}
+.navlinks a{
+    margin-top:15px;
+    font-size: 1.2em;
+    color: #fafafa;
+}
+.header a:hover{
+    text-decoration: underline;
+    color: #bae6fd; /* Light Cyan Hover */
+}
+.navlinks a:hover{
+    text-decoration: underline;
+    color: #bae6fd; /* Light Cyan Hover */
+}
+.header p{
+    font-size: 1em;
+    color: #e0f2fe; /* Soft Sky Blue */
+    margin-top: 10px;
+}
+.header img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #fafafa; /* blue border for emphasis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* subtle shadow */
+    margin: 0 auto;
+    align-items: flex-end;
+}
+.education {
+  background: linear-gradient(to right, #eff6ff, #dbeafe);
+  height: auto;
+  text-align: center;
+  padding: 30px;
+  border-radius: 18px;
+}
+.education caption{
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+  border-left: 5px solid #2563eb;
+  padding-left: 12px;
+}
+.education table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  border-color: #cbd5e1;
+}
+
+/* Header Row */
+.education th {
+ background: rgba(255, 255, 255, 0.6);
+  color: black;
+  padding: 14px;
+  text-align: left;
+  font-size: 1rem;
+}
+.education tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* Hover Effect */
+.education tr:hover {
+  background: rgba(37, 99, 235, 0.1);
+  transition: 0.3s;
+}
+/* Table Data */
+.education td {
+  padding: 12px;
+  color: #1e293b;
+  border-bottom: 1px solid #cbd5e1;
+}
+.skills {
+  background: linear-gradient(to right, #ecfdf5, #d1fae5);
+  height: auto;
+  text-align: center;
+  padding: 30px;
+  border-radius: 18px;
+}
+.skills h2{
+color: #065f46;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  border-left: 5px solid #16a34a;
+  padding-left: 12px;
+}
+.skill-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.skill-card {
+  background: rgba(255, 255, 255, 0.65);
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+.skill-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Skill Title */
+.skill-card h4 {
+  color: #064e3b;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+/* Skill Text */
+.skill-card p {
+  color: #1e293b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.experience {
+  background: linear-gradient(to right, #fefce8, #fef9c3);
+  padding: 30px;
+  border-radius: 18px;
+}
+.experience h2 {
+  color: #92400e;
+  border-left: 6px solid #ca8a04;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  padding-left: 12px;
+}
+.experience ul {
+list-style: none;
+  padding: 0;
+}
+
+/* Each Experience Item */
+.experience li {
+  padding-left: 10px;
+  padding-bottom: 10px;
+}
+
+/* Internship Title */
+.experience b {
+  font-size: 1.15rem;
+  color: #78350f;
+}
+
+/* Date Styling */
+.experience span {
+  font-size: 0.95rem;
+  color: #a16207;
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+/* Description */
+.experience p {
+  margin: 8px 0 0 0;
+  color: #52525b;
+  font-style: italic;
+  padding-bottom: 10px;
+}
+.projects {
+  background: linear-gradient(to right, #f5f3ff, #ede9fe);
+  padding: 30px;
+  border-radius: 18px;
+}
+
+/* Heading */
+.projects h2 {
+  color: #4c1d95;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  border-left: 5px solid #7c3aed;
+  padding-left: 12px;
+}
+
+/* List Styling */
+.projects ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+/* Each Project Item */
+.projects li {
+  margin-bottom: 28px;
+  padding-left: 10px;
+}
+
+/* Project Title */
+.projects b {
+  font-size: 1.15rem;
+  color: #312e81;
+}
+
+/* Description Text */
+.projects p {
+  margin: 8px 0;
+  color: #52525b;
+  line-height: 1.6;
+}
+
+/* Technology Line */
+.projects i {
+  color: #5b21b6;
+  font-weight: 600;
+}
+/* ---------------------------
+   Contact Section (Pink Gradient)
+---------------------------- */
+
+.contact {
+  background: linear-gradient(to right, #fff1f2, #ffe4e6);
+  padding: 35px;
+  border-radius: 18px;
+  width: 85%;
+  margin: 30px auto;
+}
+
+/* Heading */
+.contact h2 {
+  color: #9f1239;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  border-left: 5px solid #e11d48;
+  padding-left: 12px;
+}
+
+/* Form Layout */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Labels */
+.contact label {
+  font-weight: bold;
+  color: #881337;
+  margin-bottom: 5px;
+}
+
+/* Input Fields */
+.contact input,
+.contact textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid #fda4af;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  color: #1e293b;
+}
+
+/* Radio Buttons Group */
+.radio-group {
+display: flex;
+justify-content:center;
+align-items: center;
+text-align: start;
+  font-size: 0.95rem;
+  color: #52525b;
+}
+
+/* Checkbox Group Styling */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #52525b;
+}
+
+/* Checkbox Input */
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #e11d48; /* Matches your pink theme */
+  cursor: pointer;
+}
+
+/* Checkbox Text */
+.checkbox-group span {
+  color: #52525b;
+  font-weight: 500;
+}
+
+
+/* Submit Button */
+.contact input[type="submit"] {
+  background: #e11d48;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.contact input[type="submit"]:hover {
+  background: #be123c;
+}
+
+
